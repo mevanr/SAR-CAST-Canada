@@ -1,0 +1,39 @@
+{
+  "purpose": "Synthetic proof-of-concept for SAR-CAST Canada; not a real SAR prediction.",
+  "n_species": 30,
+  "n_regions": 20,
+  "years": [
+    1995,
+    2035
+  ],
+  "train_end_year": 2024,
+  "best_model_by_future_brier": {
+    "model": "Hybrid",
+    "AUC_future_high_risk": 0.9187513783620511,
+    "Brier_future_high_risk": 0.09407249444851112,
+    "RMSE_future_latent_risk": 0.2399389041882387,
+    "MAE_future_latent_risk": 0.20453965571988172,
+    "R2_future_latent_risk": -0.9023458268158395
+  },
+  "outputs": [
+    "action_expected_risk_reduction_2035.csv",
+    "backcast_risk_acceleration.csv",
+    "candidate_species_priority_2035.csv",
+    "fig_backcast_driver_hints.png",
+    "fig_climate_product_sensitivity.png",
+    "fig_future_scenarios.png",
+    "fig_identifiability_ridge.png",
+    "fig_model_ablation_rmse.png",
+    "fig_species_risk_trajectories.png",
+    "future_scenario_summary.csv",
+    "identifiability_detection_abundance_ridge.csv",
+    "mechanistic_coefficients.csv",
+    "ml_feature_importance.csv",
+    "model_ablation_metrics.csv",
+    "predicted_species_region_year_risk.csv",
+    "synthetic_environmental_layers.csv",
+    "synthetic_species_graph_adjacency.csv",
+    "synthetic_species_region_year_data.csv",
+    "synthetic_species_traits.csv"
+  ]
+}

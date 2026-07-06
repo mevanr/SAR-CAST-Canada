@@ -1,0 +1,16 @@
+feature,mechanistic_logit_coefficient
+protection_gap,-0.9231739995970959
+protection,-0.7825083396986487
+climate_mean,0.7399107541624224
+habitat_loss_x_specialization,0.6798101770183915
+migration_distance,-0.5185598106315306
+habitat_specialization,0.516954325119232
+drought,0.4011829799522278
+generation_length,-0.39502930547687976
+habitat_amount,-0.3469183182913018
+habitat_loss,0.346918318291297
+fragmentation,0.31681989300588675
+climate_x_fragmentation,-0.3059180143568382
+obs_bias_index,0.24250190748039135
+human_footprint,0.12123716090666607
+climate_disagreement,-0.018881319367495444
